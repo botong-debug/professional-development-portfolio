@@ -20,6 +20,7 @@ My name is Chen Botong.I am 19 years old , and I am currently studying a Bachelo
 ## SECP1513 Activities & Assignments
 * **[Lab Activity: PC Assembly](Computerassembly.md)**
 * **[Assignment 1: AI Video on Visit to NALI 2026](Assignment1.md)**
+* **[Assignment 2: Poster on Industry Talk 1](Assignment2.md)**
 
 
 
