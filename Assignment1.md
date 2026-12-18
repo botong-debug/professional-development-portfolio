@@ -6,7 +6,7 @@
  
  **Date & Venue:** 28–29 October 2026, Dewan Sultan Iskandar, UTM Johor Bahru
   
- **Video Link:** https://youtu.be/ESD66AmlHTc
+ **Video Link:**[Click to view ] https://youtu.be/ESD66AmlHTc
 
 ## Expericence
 I visited the New Academia Learning Innovation (NALI 2026) with group members. 
