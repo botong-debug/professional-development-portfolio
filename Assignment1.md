@@ -1,11 +1,6 @@
 ## Assignment 1: AI Video on Visit to NALI 2026
  **Event:** New Academia Learning Innovation (NALI 2026) — *Human-AI Synergy in Pedagogy*
- 
- **Date & Venue:** 28–29 October 2026, Dewan Sultan Iskandar, UTM Johor Bahru
- 
- 
- **Date & Venue:** 28–29 October 2026, Dewan Sultan Iskandar, UTM Johor Bahru
-  
+ **Date & Venue:** 28–29 October 2026, Dewan Sultan Iskandar, UTM Johor Bahru 
  **Video Link:**[Click to view](https://youtu.be/ESD66AmlHTc)
 
 ## Expericence
