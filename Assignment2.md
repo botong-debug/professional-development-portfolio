@@ -13,7 +13,7 @@ On 26 October 2026, I attended the TIS Webinar – Industry Talk 1 titled *From 
 
 ## Poster Submission
 
-* **Download Poster (PDF):** [View A4 Poster][A2_Group1.pdf](https://github.com/user-attachments/files/36529606/A2_Group1.pdf)
+* **Download Poster (PDF):** [View A4 Poster](A2_Group1.pdf)
 
 
 <p align="center">
