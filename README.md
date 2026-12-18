@@ -17,6 +17,17 @@ My name is Chen Botong.I am 19 years old , and I am currently studying a Bachelo
 * **Short-Term Goal:** Strengthen my foundation in programming, web development, and core computer science subjects while gaining hands-on experience through university projects.
 * **Long-Term Goal:** Build strong expertise in network security and cybersecurity, and grow into a skilled tech professional who creates safer and more reliable digital systems.
 
+## SECP1513 Activities & Assignments
+### * [Lab Activity: PC Assembly]：
+
+
+
+
+
+
+
+  
+
 
 ## Computer assembly
   Today, I took a computer assembly course with my classmates. 
