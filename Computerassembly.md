@@ -13,7 +13,7 @@ This lab session provided a valuable practical learning experience. By following
 
 ---
 
-## Photo Documentation
+## Photo 
 <img width="1920" height="2560" alt="53ab386559fd179c37bc2cf8ba01c4fe" src="https://github.com/user-attachments/assets/90470794-3b15-44f7-a6e2-e52a3c6f526a" />
 <img width="1920" height="2560" alt="72b803c533f9cbde29a5f8fe46875a37" src="https://github.com/user-attachments/assets/73b7c18b-e335-4f2d-afeb-cf11856e600a" />
 
