@@ -14,9 +14,11 @@ My name is Chen Botong.I am 19 years old today, and I am currently studying a Ba
 * **German:** B1 Level
 
   ## Computer assembly
-  Today, I took a computer assembly course with my classmates. During the course, the teacher taught us step by step about the computer components and how to assemble them. We also conducted practical operations on assembling computers, which benefited me greatly. I successfully learned about various computer components and how to assemble computers.
+  Today, I took a computer assembly course with my classmates. 
   <img width="1920" height="2560" alt="53ab386559fd179c37bc2cf8ba01c4fe" src="https://github.com/user-attachments/assets/90470794-3b15-44f7-a6e2-e52a3c6f526a" />
 <img width="1920" height="2560" alt="72b803c533f9cbde29a5f8fe46875a37" src="https://github.com/user-attachments/assets/73b7c18b-e335-4f2d-afeb-cf11856e600a" />
+During the course,。our lecturer walked us through each computer component step by step and showed us how everything fits together. Getting to assemble the PC ourselves was a really great experience, and I learned a lot about different hardware parts and how to put a computer together.
+
 
 ## Assignment 1: AI Video on Visit to NALI 2026
  **Event:** New Academia Learning Innovation (NALI 2026) — *Human-AI Synergy in Pedagogy*
@@ -25,12 +27,12 @@ My name is Chen Botong.I am 19 years old today, and I am currently studying a Ba
 * **Date & Venue:** 28–29 October 2026, Dewan Sultan Iskandar, UTM Johor Bahru
 * **Video Link:** https://youtu.be/ESD66AmlHTc
 
- ## Reflection
+ ### Reflection
 
-### What I Gained from the Visit
+#### What I Gained from the Visit
 Visiting NALI 2026 at Dewan Sultan Iskandar was an eye-opening experience for me as a first-year student. Walking through the exhibition booths and listening to the presenters gave me a much clearer picture of how Artificial Intelligence (AI) and Information and Communication Technology (ICT) are applied in real classrooms to make learning more interactive and engaging. Conducting interviews with the innovators and collaborating with my teammates to produce an AI video also helped me build confidence and improve my communication skills.
 
-### Personal Thoughts & Perspective
+#### Personal Thoughts & Perspective
 Seeing the theme *Human-AI Synergy in Pedagogy* brought to life made me realize that technology works best when it supports educators and students rather than replacing human interaction. As a Computer Network and Security student, this visit sparked my interest in understanding how these digital learning platforms are built behind the scenes. 
 
 
