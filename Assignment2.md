@@ -18,7 +18,7 @@ On 26 October 2026, I attended the TIS Webinar – Industry Talk 1 titled *From 
 
 
 <p align="center">
-  <img width="600" alt="Industry Talk 1 Poster" src="images/assignment2-poster.png" />
+  <img width="4960" height="7016" alt="A2_Group1" src="https://github.com/user-attachments/assets/cb23b2d2-6892-4116-86f9-5283835b457d" />
 </p>
 
 ---
