@@ -1,6 +1,6 @@
 # Hello，Welcome to my e-portfolio！
 ## About Me
-My name is Chen Botong.I am 19 years old today, and I am currently studying a Bachelor's in Cybersecurity at Universiti Teknologi Malaysia. I am a freshman. Besides that, I am very interested in computer programming and computer systems. I hope to learn a variety of useful knowledge at UTM to help me in my future career and wish to work as a cybersecurity worker in a company.
+My name is Chen Botong.I am 19 years old , and I am currently studying a Bachelor's in Cybersecurity at Universiti Teknologi Malaysia as a freshman from China.
 
 ## Skills & Languages
 
@@ -12,7 +12,12 @@ My name is Chen Botong.I am 19 years old today, and I am currently studying a Ba
 * **Chinese:** Native
 * **English:** IELTS 5.5
 * **German:** B1 Level
+  
+## My Goals
+* **Short-Term Goal:** Strengthen my foundation in programming, web development, and core computer science subjects while gaining hands-on experience through university projects.
+* **Long-Term Goal:** Build strong expertise in network security and cybersecurity, and grow into a skilled tech professional who creates safer and more reliable digital systems.
 
+  
   ## Computer assembly
   Today, I took a computer assembly course with my classmates. 
   <img width="1920" height="2560" alt="53ab386559fd179c37bc2cf8ba01c4fe" src="https://github.com/user-attachments/assets/90470794-3b15-44f7-a6e2-e52a3c6f526a" />
