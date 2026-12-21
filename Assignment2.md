@@ -1,7 +1,6 @@
 # Assignment 2: Poster on Industry Talk 1
 
 ## Activity Overview
-* **Course:** SECP1513 – Technology and Information System
 * **Event:** TIS Webinar – Industry Talk 1
 * **Title:** *From Developer to CEO: The Perfect Blend of Technology and Business*
 * **Speaker:** Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak (CEO, AR Mechatronics PLT)
