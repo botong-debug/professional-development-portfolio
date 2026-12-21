@@ -25,8 +25,6 @@ On 26 October 2026, I attended the TIS Webinar – Industry Talk 1 titled *From 
 
 ## Reflection
 
-### Insights & Motivation
 Attending this industry talk gave me valuable insight into how technical expertise and business thinking complement each other in the real world. Hearing about the speaker's journey from a developer to a CEO showed me that careers in Information and Communication Technology (ICT) are not limited to writing code. ICT professionals play an essential role in solving real-world problems, driving innovation, and creating meaningful impact across industries.
 
-### Personal Perspective
 The session strongly motivated me to look beyond technical skills alone. As a Computer Network and Security student with an interest in programming and web development, I realized that building solid technical foundations is only the first step. Developing communication skills, understanding business needs, and seeing how technology creates real value will prepare me to contribute more effectively to the industry in the future.
