@@ -18,3 +18,12 @@ On 9 December 2026, I participated in the TIS Webinar – Industry Talk , Future
 </p>
 
 ---
+## Reflection
+### What I Gained form the industry talk
+Attending this industry talk gave me a better understanding of the potential career opportunities available to Computer Science and Information Technology graduates. It encouraged me to think about the importance of developing relevant technical knowledge and professional skills to prepare for the changing technology industry.
+
+I also realized that building a successful career requires continuous learning, adaptability, and the willingness to explore new technologies. These qualities are important for graduates who want to remain competitive and contribute to the IT industry.
+### Personal Thoughts & Perspective
+This session motivated me to take greater responsibility for my future career development. As a university student, I believe that learning should not be limited to academic knowledge alone. Gaining practical experience, improving communication skills, and keeping up with technological developments are also important.
+
+Overall, this industry talk provided a valuable opportunity to connect academic learning with future career expectations. It reminded me to continuously improve myself and prepare for the challenges and opportunities in the technology industry.
