@@ -6,7 +6,7 @@
 * **Speaker:** Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak (CEO, AR Mechatronics PLT)
 * **Date & Platform:** 26 October 2026 (2:00 PM – 4:00 PM), Cisco Webex
 
-On 26 October 2026, I attended the TIS Webinar – Industry Talk 1 titled *From Developer to CEO: The Perfect Blend of Technology and Business*, delivered by Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak, Chief Executive Officer of AR Mechatronics PLT, via Cisco Webex. Following the session, my group of five collaborated to design an A4 poster covering the executive summary, introduction, key topics discussed during the talk, and our reflections.
+On 26 October 2026, I attended the TIS Webinar – Industry Talk  *From Developer to CEO: The Perfect Blend of Technology and Business*, delivered by Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak, Chief Executive Officer of AR Mechatronics PLT, via Cisco Webex. Following the session, my group of five collaborated to design an A4 poster covering the executive summary, introduction, key topics discussed during the talk, and our reflections.
 
 ---
 
