@@ -1,7 +1,7 @@
-# Assignment 2: Poster on Industry Talk 1
+# Assignment 2: Poster on Industry Talk 
 
 ## Activity Overview
-* **Event:** TIS Webinar – Industry Talk 1
+* **Event:** TIS Webinar – Industry Talk 
 * **Title:** *From Developer to CEO: The Perfect Blend of Technology and Business*
 * **Speaker:** Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak (CEO, AR Mechatronics PLT)
 * **Date & Platform:** 26 October 2026 (2:00 PM – 4:00 PM), Cisco Webex
