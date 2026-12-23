@@ -10,4 +10,4 @@ On 9 December 2026, I participated in the TIS Webinar – Industry Talk , Future
 
 ## Newsletter
 
-* **Download Newsletter (PDF):** [View Newsletter][A4_Group1.pdf](https://github.com/user-attachments/files/36750195/A4_Group1.pdf)]
+* **Download Newsletter (PDF):** [View Newsletter](https://github.com/user-attachments/files/36750195/A4_Group1.pdf)]
