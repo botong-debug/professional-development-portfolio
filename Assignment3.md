@@ -10,7 +10,7 @@ On 16 December 2026, I participated in the TIS Webinar – Industry Talk 3.0, pr
 
 ## Report
 
-* **Download Report (PDF):** [View Report][Assignment3_Group1.pdf](https://github.com/user-attachments/files/36999033/Assignment3_Group1.pdf)
+* **Download Report (PDF):** [View Report](https://github.com/user-attachments/files/36999033/Assignment3_Group1.pdf)
 
   
 <p align="center">
