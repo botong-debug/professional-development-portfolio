@@ -10,12 +10,13 @@ On 16 December 2026, I participated in the TIS Webinar – Industry Talk 3.0, pr
 
 ## Report
 
-* **Download Newsletter (PDF):** [Assignment3_Group1.pdf](https://github.com/user-attachments/files/36999033/Assignment3_Group1.pdf)
+* **Download Report (PDF):** [View Report][Assignment3_Group1.pdf](https://github.com/user-attachments/files/36999033/Assignment3_Group1.pdf)
 
   
 <p align="center">
-  <img width="2481" height="3508" alt="A4_Group1-图片-1" src="https://github.com/user-attachments/assets/ff0a5673-9a3e-48eb-802f-b94875727a20" />
-  <img width="2481" height="3508" alt="A4_Group1-图片-0" src="https://github.com/user-attachments/assets/8e3b27b5-bbe1-4166-a29a-39f83f24bc1f" />
+<img width="2550" height="3300" alt="Assignment3_Group1-图片-2" src="https://github.com/user-attachments/assets/18c900aa-d214-4b16-8da5-6213966883a7" />
+<img width="2550" height="3300" alt="Assignment3_Group1-图片-1" src="https://github.com/user-attachments/assets/4b21d0f7-5137-4a64-9cc1-9574ed1fbfff" />
+<img width="2550" height="3300" alt="Assignment3_Group1-图片-0" src="https://github.com/user-attachments/assets/ca8b7d0b-18f9-4a56-87dd-81cdcf193cde" />
 </p>
 
 ---
