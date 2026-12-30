@@ -14,9 +14,9 @@ On 16 December 2026, I participated in the TIS Webinar – Industry Talk 3.0, pr
 
   
 <p align="center">
-<img width="2550" height="3300" alt="Assignment3_Group1-图片-2" src="https://github.com/user-attachments/assets/18c900aa-d214-4b16-8da5-6213966883a7" />
-<img width="2550" height="3300" alt="Assignment3_Group1-图片-1" src="https://github.com/user-attachments/assets/4b21d0f7-5137-4a64-9cc1-9574ed1fbfff" />
 <img width="2550" height="3300" alt="Assignment3_Group1-图片-0" src="https://github.com/user-attachments/assets/ca8b7d0b-18f9-4a56-87dd-81cdcf193cde" />
+<img width="2550" height="3300" alt="Assignment3_Group1-图片-1" src="https://github.com/user-attachments/assets/4b21d0f7-5137-4a64-9cc1-9574ed1fbfff" />
+<img width="2550" height="3300" alt="Assignment3_Group1-图片-2" src="https://github.com/user-attachments/assets/18c900aa-d214-4b16-8da5-6213966883a7" />
 </p>
 
 ---
