@@ -1,4 +1,4 @@
-# Assignment 3: Newsletter on Industry Talk 
+# Assignment 3: Report on Industry Talk 
 
 ## Activity Overview
 * **Event:** TIS Webinar – Industry Talk 
@@ -8,9 +8,10 @@
 
 On 16 December 2026, I participated in the TIS Webinar – Industry Talk 3.0, presented by Mr. Eric Low from AeroGreen Asia Sdn. Bhd. The session explored how Internet of Things (IoT) technology can be applied to solve real-world problems, particularly in smart agriculture. Through this industry talk, I gained a better understanding of how hardware, software, networking and data management work together to develop practical technological solutions.
 
-## Newsletter
+## Report
 
-* **Download Newsletter (PDF):** [View Newsletter](https://github.com/user-attachments/files/36750195/A4_Group1.pdf)
+* **Download Newsletter (PDF):** [Assignment3_Group1.pdf](https://github.com/user-attachments/files/36999033/Assignment3_Group1.pdf)
+
   
 <p align="center">
   <img width="2481" height="3508" alt="A4_Group1-图片-1" src="https://github.com/user-attachments/assets/ff0a5673-9a3e-48eb-802f-b94875727a20" />
