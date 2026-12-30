@@ -22,3 +22,9 @@ On 16 December 2026, I participated in the TIS Webinar – Industry Talk 3.0, pr
 ---
 ## Reflection
 ### What I Gained form the industry talk
+I learned that IoT connects physical devices to software systems, allowing data to be collected, processed and monitored. I also gained knowledge about sensors, databases, networking and the importance of programming in developing IoT solutions.
+
+
+### Personal Thoughts & Perspective
+This industry talk helped me understand how technology can solve real-world problems. The AeroPod project showed me the practical applications of IoT in agriculture.
+During my next four years of study, I want to improve my programming and technical skills. I also need to practise more through projects instead of only learning from textbooks. I hope these experiences will help me become more prepared for my future career in Computer Science.
